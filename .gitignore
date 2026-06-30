@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Runtime artifacts
+logs/
+loader.config
+
+# macOS
+.DS_Store
